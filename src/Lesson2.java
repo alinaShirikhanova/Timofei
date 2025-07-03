@@ -5,7 +5,6 @@ public class Lesson2 {
     public static void main(String[] args) {
 //        new Scanner()
 
-
 //        float number = 12.8854648000000f;
 //
 //        double d = 90.1929432984898928492849384982394942829842984928492849428;
@@ -16,7 +15,6 @@ public class Lesson2 {
 //        BigDecimal number1 = new BigDecimal("0.1");
 //        BigDecimal number2 = new BigDecimal("0.2");
 //        System.out.println(number1.add(number2));
-
 
 //        float a = 454.432f;
 //        double b = 56546546.857;
@@ -31,7 +29,6 @@ public class Lesson2 {
 //        boolean res1 = (10 < x && x < 12 || 20 < x && x < 22) && (0 < y && y < 5);
 //        System.out.println(res1);
 
-
         char c = 'A';
         int n = 'U';
 //        String
@@ -41,7 +38,5 @@ public class Lesson2 {
         int i = 10;
         System.out.println(--i);
         System.out.println(i);
-
-
     }
 }
