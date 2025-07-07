@@ -5,10 +5,11 @@ public class Lesson3 {
 //        1 способ
 //        int[] array1 = {1, 2, 3, 4, 5, 6};
 ////        2 способ
-//        double[] array2 = new double[5]; // 0.0
+        double[] array2 = new double[5]; // 0.0
 //        boolean[] array3 = new boolean[5]; // false
 //        boolean[] array4 = new boolean[5]; // false
-//        String[] array5 = new String[5]; // \u0000
+//        char
+//        String[] array5 = new String[5]; // null
 //
 //        System.out.println();
 //        3 способ
@@ -42,7 +43,7 @@ public class Lesson3 {
 //        }
 //        System.out.println(max);
 
-        int[] array = new int[];
+//        int[] array = new int[];
     }
 }
 
