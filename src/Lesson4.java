@@ -44,5 +44,30 @@ public class Lesson4 {
 //        array[i] = array[array.length - 1 - i];
 //        array[array.length - 1 - i] = temp;
 
+//        Scanner scanner = new Scanner(System.in);
+//        int n = scanner.nextInt();
+//        int[] array = new int[n];
+//        for (int i = 0; i < n; i++) {
+//            array[i] = scanner.nextInt();
+//        }
+//        for (int i = array.length; i > 0; i--) {//в файле требуется не строгое неравенство, а нужно строгое.
+//            System.out.print(i + " ");
+//        }
+
+
+
+//        Scanner scanner = new Scanner(System.in);
+//        int n = scanner.nextInt();
+//        int[] array = new int[n];
+//        int[] second_array = new int[n];
+//        for (int i = 0; i < n; i++) {
+//            array[i] = scanner.nextInt();
+//        }
+//        for (int i = 0; i < n; i++) {
+//            second_array[array.length - 1 - i] = array[i];
+//        }
+//        for (int i = 0; i < n; i++) {
+//            System.out.print(second_array[i] + " ");
+//        }
     }
 }
