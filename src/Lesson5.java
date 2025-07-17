@@ -57,20 +57,29 @@ public class Lesson5 {
 
 //        System.out.println(array[1][2]);
 //        int[][] arr = new int[3][3];
-        int n = scanner.nextInt();
-        int m = scanner.nextInt();
-        int[][] array = new int[n][m];
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                array[i][j] = scanner.nextInt();
-            }
-        }
-        int cnt = 0;
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                cnt += array[i][j];
-            }
-        }
+//        int n = scanner.nextInt();
+//        int m = scanner.nextInt();
+//        int[][] array = new int[n][m];
+//        for (int i = 0; i < n; i++) {
+//            for (int j = 0; j < m; j++) {
+//                array[i][j] = scanner.nextInt();
+//            }
+//        }
+//        int cnt = 0;
+//        for (int i = 0; i < n; i++) {
+//            for (int j = 0; j < m; j++) {
+//                cnt += array[i][j];
+//            }
+//        }
+//        System.out.println(cnt);
+
+//        int number = 34722;
+//        int cnt = 0;
+//        while (number > 0){
+//            number /= 10;
+//            cnt++;
+//        }
+//        System.out.println(cnt);
 
 
     }
