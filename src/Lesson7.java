@@ -50,7 +50,7 @@ public class Lesson7 {
 //        System.out.println("Номер телефона: " + phoneNumber);
 //        System.out.println("**************************");
 //    }
-//    public static void printVisitCard( String phoneNumber,int age){
+//    public static void printVisitCard(String phoneNumber, int age) {
 //        System.out.println("**************************");
 //        System.out.println("Имя: " + name);
 //        System.out.println("Номер телефона: " + phoneNumber);
