@@ -30,7 +30,7 @@ public class Lesson14 {
         final User user = new User("Alina", "alina123", "123", 100);
         user.age = 190;
 
-        Math.pow()
+//        Math.pow()
 
     }
 }

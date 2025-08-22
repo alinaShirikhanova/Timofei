@@ -28,5 +28,7 @@ public class Test {
         int temp = a;
         a = b;
         b = temp;
+
+        Lesson1 lesson1 = new Lesson1();
     }
 }
