@@ -1,8 +1,7 @@
 
-import java.util.Scanner;
-
 public class Lesson1 {
     public static void main(String[] args) {
+
 ////        String a = consol.nextLine();
 ////        String x = a;
 //        System.out.println(10.0 / 3);
@@ -17,7 +16,7 @@ public class Lesson1 {
 //        int result = first + second;
 //
 //        long number = 2147899900000000000L;
-        Scanner consol = new Scanner(System.in);
+//        Scanner consol = new Scanner(System.in);
 //        byte first = consol.nextByte();
 //        int second = consol.nextInt();
 //
@@ -29,10 +28,10 @@ public class Lesson1 {
 
         // Пользователь вводит четырехзначное число.
 //        Вывести все цифры числа
-        int x = consol.nextInt();
-        System.out.println(x / 1000);
-        System.out.println(x / 100 % 10);
-        System.out.println(x / 10 % 10);
-        System.out.println(x % 10);
+//        int x = consol.nextInt();
+//        System.out.println(x / 1000);
+//        System.out.println(x / 100 % 10);
+//        System.out.println(x / 10 % 10);
+//        System.out.println(x % 10);
     }
 }

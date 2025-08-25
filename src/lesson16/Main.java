@@ -1,6 +1,7 @@
 package lesson16;
 
 
+import lesson17.Car;
 
 public class Main {
     public static void main(String[] args) {
@@ -21,6 +22,6 @@ public class Main {
         User user = new User();
         System.out.println(user.name);
 
-        Math math = new Math()
+//        Math math = new Math()
     }
 }
