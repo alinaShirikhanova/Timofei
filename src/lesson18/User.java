@@ -20,4 +20,10 @@ public class User {
             this.login = login;
     }
 
+
+//    public void turnOn(){
+//
+//    }
+
+
 }

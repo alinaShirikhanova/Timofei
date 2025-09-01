@@ -3,8 +3,20 @@ package lesson18;
 public class Main {
     public static void main(String[] args) {
 //        Cat cat = new Cat(12, "Чеширский");
-//        Animal animal = new Cat(12, "Чеширский");
-//        Animal animal2 = new Dog(12, 10);
+        Animal animal = new Cat(12, "Чеширский");
+        Animal animal2 = new Dog(12, 10);
+        animal.sound();
+//        animal.doSmth();
+
+//        Animal.doSmth();
+
+
+//        Объектно-ориентированное программирование (ООП)
+//        Наследование
+//        Полиморфизм
+//        Инкапсуляция
+
+//        ПОЛИМОРФИЗМ
 //        Cat cat = (Cat) animal;
 //        animal.
 //        cat.
@@ -25,16 +37,21 @@ public class Main {
 
 
         User user = new User("1", "1");
+//        user.login = "1"
 //        System.out.println(user.login);
         System.out.println(user.getLogin());
 //        user.login = ""
         user.setLogin("1");
 
+//        Инкапсуляция
+//        Стиральная машина
+//
+
     }
-    public static void printInfo(Animal animal){
-        System.out.println(((Cat) animal).breed);
+//    public static void printInfo(Animal animal){
+//        System.out.println(((Cat) animal).breed);
 //        Cat cat = (Cat) animal;
 //        System.out.println(cat.breed);
 
-    }
+//    }
 }

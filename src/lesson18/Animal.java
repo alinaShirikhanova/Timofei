@@ -7,8 +7,12 @@ class Animal {
         this.age = age;
     }
 
-    final void sound(){
+    void sound(){
         System.out.println("Животное издает звук");
+    }
+
+    static void doSmth(){
+        System.out.println("Что-то");
     }
 }
 

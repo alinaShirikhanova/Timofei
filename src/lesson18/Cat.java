@@ -9,11 +9,14 @@ public class Cat extends Animal {
         this.breed = breed;
     }
 
-    //    @Override
-//    void sound(){
-//        super.sound();
-//        System.out.println("МЯУ");
-//    }
+    @Override
+    void sound(){
+        System.out.println("МЯУ");
+    }
+
+    static void doSmth(){
+        System.out.println("Что-то CAT");
+    }
 
     public void meow(){
         System.out.println("МЯУ");
