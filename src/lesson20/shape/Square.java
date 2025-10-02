@@ -16,6 +16,6 @@ public class Square extends Shape {
 
     public void printInfo(){
         super.printInfo();
-        System.out.printf("Фигура цвета: %s", width);
+        System.out.printf("Фигура цвета: %s", width, color);
     }
 }
