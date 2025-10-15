@@ -11,7 +11,7 @@ public class Matrix<T> {
         int sum = 0;
         for (Object[] ints : matrix) {
             for (Object anInt : ints) {
-                sum += anInt;
+//                sum += anInt;
             }
         }
         return sum;
